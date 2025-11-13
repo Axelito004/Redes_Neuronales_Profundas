@@ -1,5 +1,7 @@
 # SISTEMA DE RECOMENDACIÓN MEJORADO CON MLP
-# ==========================================
+# ========================================== 
+#pip install tensorflow matplotlib scikit-learn numpy 
+#Recordar usar la version de Python más estabe 3.10.X
 
 import numpy as np
 import tensorflow as tf
